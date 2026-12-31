@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 930" width="1200" height="930" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="How it works: Server A uploads archives and settings to SFTP storage, Server B downloads and restores them"><defs><marker id="g" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker><marker id="y" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b45309"/></marker></defs><rect x="0" y="0" width="1200" height="930" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="40" y="50" font-size="28" fill="#111827" font-weight="700" text-anchor="start">Hestia Easy Backup &amp; Restore: how it works</text>
+<rect x="30" y="85" width="300" height="200" rx="12" fill="#fff7ed" stroke="#f59e0b" stroke-width="2"/>
+<text x="180" y="122" font-size="21" fill="#111827" font-weight="700" text-anchor="middle">Server A (old)</text>
+<text x="180" y="148" font-size="16" fill="#f59e0b" font-weight="700" text-anchor="middle">hestia-export.sh</text>
+<text x="180" y="186" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">Collects the server settings</text>
+<text x="180" y="212" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">Can make a fresh backup</text>
+<text x="180" y="238" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">of all or chosen accounts</text>
+<rect x="450" y="85" width="300" height="200" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+<text x="600" y="122" font-size="21" fill="#111827" font-weight="700" text-anchor="middle">SFTP storage</text>
+<text x="600" y="148" font-size="16" fill="#334155" font-weight="700" text-anchor="middle">where Hestia sends its backups</text>
+<text x="600" y="186" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">account archives (.tar)</text>
+<text x="600" y="212" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">settings profile (.tar.gz)</text>
+<text x="600" y="238" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">passwords in configs removed*</text>
+<rect x="870" y="85" width="300" height="200" rx="12" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="1020" y="122" font-size="21" fill="#111827" font-weight="700" text-anchor="middle">Server B (new)</text>
+<text x="1020" y="148" font-size="16" fill="#15803d" font-weight="700" text-anchor="middle">hestia-pull.sh</text>
+<text x="1020" y="186" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">Menu: one, some or all accounts</text>
+<text x="1020" y="212" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">Aligns PHP, database, templates</text>
+<text x="1020" y="238" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">Restores and checks the result</text>
+<path d="M330 185 H438" fill="none" stroke="#b45309" stroke-width="4" marker-end="url(#y)"/>
+<text x="390" y="170" font-size="15" fill="#b45309" font-weight="700" text-anchor="middle">upload</text>
+<path d="M750 185 H858" fill="none" stroke="#15803d" stroke-width="4" marker-end="url(#g)"/>
+<text x="810" y="170" font-size="15" fill="#15803d" font-weight="700" text-anchor="middle">download</text>
+<text x="40" y="335" font-size="21" fill="#111827" font-weight="700" text-anchor="start">The steps</text>
+<rect x="30" y="352" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="388" r="19" fill="#b45309"/>
+<text x="68" y="394" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+<text x="104" y="383" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Server A: run hestia-export.sh</text>
+<text x="104" y="407" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">Uploads the settings profile. With --backup all it also makes fresh archives.</text>
+<rect x="30" y="432" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="468" r="19" fill="#15803d"/>
+<text x="68" y="474" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+<text x="104" y="463" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Server B: run hestia-pull.sh</text>
+<text x="104" y="487" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">Type the SFTP password once. It is not saved. You see the list of accounts and archives.</text>
+<rect x="30" y="512" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="548" r="19" fill="#15803d"/>
+<text x="68" y="554" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+<text x="104" y="543" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Align the server</text>
+<text x="104" y="567" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">PHP versions and extensions, php.ini, database settings, templates. It asks before each change.</text>
+<rect x="30" y="592" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="628" r="19" fill="#15803d"/>
+<text x="68" y="634" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+<text x="104" y="623" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Choose accounts and restore</text>
+<text x="104" y="647" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">Newest archive or a date you pick. An existing account is overwritten only if you say so.</text>
+<rect x="30" y="672" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="708" r="19" fill="#15803d"/>
+<text x="68" y="714" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+<text x="104" y="703" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Check the sites here</text>
+<text x="104" y="727" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">Each site is asked directly on this server, before DNS is changed.</text>
+<rect x="30" y="752" width="1140" height="72" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<circle cx="68" cy="788" r="19" fill="#15803d"/>
+<text x="68" y="794" font-size="18" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+<text x="104" y="783" font-size="18" fill="#111827" font-weight="700" text-anchor="start">Change the address in Cloudflare (optional)</text>
+<text x="104" y="807" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">Shows the exact records, asks for a yes, and can undo the change.</text>
+<text x="40" y="858" font-size="16" fill="#4b5563" font-weight="400" text-anchor="start">The export script only reads Server A, unless you ask for a fresh backup. The pull script never changes the storage.</text>
+<text x="40" y="884" font-size="15" fill="#6b7280" font-weight="400" text-anchor="start">* php.ini is the exception: it is copied whole, because it is applied as it is.</text></svg>
