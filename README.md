@@ -1,4 +1,4 @@
-# hestia easy backup restore
+# Hestia easy backup restore
 
 Two scripts for **Hestia Control Panel** that make it easy to back up accounts to SFTP storage and restore them on another server (or on the same one), from a menu. They also bring over what the account archives do not contain: PHP versions and extensions, `php.ini`, database settings, templates.
 
